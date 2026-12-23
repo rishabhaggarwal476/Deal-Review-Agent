@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "text": "Defensible technology, Indian leadership or global scale. Healthcare first, plus enterprise AI and deep tech.",
+  "stages": "Seed, Pre-Series A, Series A, Series B",
+  "chequeMin": 1,
+  "chequeMax": 5,
+  "ownMin": 8,
+  "ownMax": 20,
+  "horizon": "7 to 10 years",
+  "moic": 10,
+  "exclusions": "",
+  "weights": {
+    "team": 15,
+    "product": 20,
+    "traction": 15,
+    "market": 15,
+    "economics": 10,
+    "regulation": 5,
+    "valuation": 10,
+    "coinvestor": 5,
+    "mandate": 5
+  },
+  "watchlist": ""
+}
